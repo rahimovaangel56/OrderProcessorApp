@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessorApp", "OrderProcessorApp\OrderProcessorApp.csproj", "{C35880B2-DC6B-48AA-A74B-CA6B918F8D81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderProcessorApp.Tests", "OrderProcessorApp.Tests\OrderProcessorApp.Tests.csproj", "{0519C042-33EE-40F9-B787-C1924143007B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C35880B2-DC6B-48AA-A74B-CA6B918F8D81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C35880B2-DC6B-48AA-A74B-CA6B918F8D81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C35880B2-DC6B-48AA-A74B-CA6B918F8D81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C35880B2-DC6B-48AA-A74B-CA6B918F8D81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0519C042-33EE-40F9-B787-C1924143007B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0519C042-33EE-40F9-B787-C1924143007B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0519C042-33EE-40F9-B787-C1924143007B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0519C042-33EE-40F9-B787-C1924143007B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {52DB5DBB-25A1-41C3-92E0-55F9E3ACF0F3}
+	EndGlobalSection
+EndGlobal
